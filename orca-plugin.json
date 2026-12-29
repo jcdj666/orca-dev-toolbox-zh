@@ -1,0 +1,32 @@
+{
+  "manifestVersion": 2,
+  "id": "dev-toolbox-zh",
+  "name": "Dev Toolbox 汉化",
+  "version": "0.8.2",
+  "execution": "sandboxed-ui",
+  "description": "Orca 侧栏里的 49 个离线开发者工具（汉化版）：JWT、证书、Docker run 转 Compose、JSON diff、TOML、密钥脱敏、LLM token 计数、ANSI 日志清洗、cron、正则等。",
+  "license": "MIT",
+  "repository": "https://github.com/thailoc-dev/orca-dev-toolbox",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "panels": [
+      {
+        "id": "toolbox",
+        "title": "Dev Toolbox 汉化",
+        "icon": "wrench",
+        "entry": "panel/index.html"
+      }
+    ]
+  },
+  "capabilities": [
+    {
+      "kind": "storage:own"
+    }
+  ],
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "Orca 侧栏中的 Dev Toolbox 汉化版：工具列表、由 docker run 命令转换出的 Compose 服务，以及去除颜色代码后的测试输出"
+  }
+}
